@@ -1,0 +1,28 @@
+{
+  "name": "dependency-mcp-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A synthetic, evidence-backed dependency impact demo over MCP",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/*.test.ts",
+    "check": "prettier --check . && npm run build && npm test",
+    "demo": "tsx src/demo.ts",
+    "start": "node dist/src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.4.0",
+    "@types/node": "^22.0.0",
+    "prettier": "^3.10.1",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}
